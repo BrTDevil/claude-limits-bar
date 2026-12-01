@@ -4,6 +4,6 @@ export type Ctx = { tokens: number | null; window: number; threshold: number | n
 
 declare module 'claude-code' {
   interface PluginState {
-    'limite-bar': { limits: Limit[]; ctx: Ctx | null }
+    'limits-bar': { limits: Limit[]; ctx: Ctx | null }
   }
 }

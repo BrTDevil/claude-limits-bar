@@ -1,4 +1,4 @@
-# limite-bar
+# limits-bar
 
 Mod pentru Claude Code care afișează, în dreapta rândului de mod din footer (`⏵⏵ auto mode on ...`), trei bare colorate: limita pe 5 ore și limita săptămânală ale abonamentului (procent folosit + timp până la resetare), plus contextul curent al conversației și cât mai rămâne până la auto-compact.
 
@@ -15,12 +15,12 @@ Culori: verde sub 70%, galben 70–89%, roșu de la 90%. Cifrele vin din ultimul
 În Claude Code, la prompt:
 
 ```
-/plugin install limite-bar --marketplace BrTDevil/claude-limits-bar
+/plugin install limits-bar --marketplace BrTDevil/claude-limits-bar
 ```
 
 Din shell:
 
 ```
-claude plugin install limite-bar --marketplace BrTDevil/claude-limits-bar
+claude plugin install limits-bar --marketplace BrTDevil/claude-limits-bar
 ```
 

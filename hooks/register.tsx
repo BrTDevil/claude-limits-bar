@@ -3,8 +3,8 @@ import type { Register } from 'claude-code'
 
 import type { Ctx, Limit } from '../types'
 
-const limits = atom({ plugin: 'limite-bar', key: 'limits' } as const, [] as Limit[])
-const ctx = atom({ plugin: 'limite-bar', key: 'ctx' } as const, null as Ctx | null)
+const limits = atom({ plugin: 'limits-bar', key: 'limits' } as const, [] as Limit[])
+const ctx = atom({ plugin: 'limits-bar', key: 'ctx' } as const, null as Ctx | null)
 
 function k(n: number): string {
   return n >= 1000 ? `${Math.round(n / 1000)}k` : `${n}`

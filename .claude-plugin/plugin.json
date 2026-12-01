@@ -1,1 +1,1 @@
-{ "name": "limite-bar", "version": "0.2.0", "description": "Bară colorată cu limita pe 5 ore, cea săptămânală și contextul curent până la auto-compact, în dreapta footer-ului", "types": "./types/index.d.ts" }
+{ "name": "limits-bar", "version": "0.2.0", "description": "Bară colorată cu limita pe 5 ore, cea săptămânală și contextul curent până la auto-compact, în dreapta footer-ului", "types": "./types/index.d.ts" }
