@@ -1,0 +1,5 @@
+{
+  "name": "limite-bar",
+  "owner": { "name": "BrTDevil" },
+  "plugins": [{ "name": "limite-bar", "source": "./" }]
+}
